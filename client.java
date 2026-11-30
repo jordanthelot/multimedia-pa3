@@ -55,6 +55,7 @@ public static void main(String args[]){
         SwingUtilities.invokeAndWait(() -> {
             window = new JFrame("PA3- M-JPEG");
             display = new JLabel();
+            display.setPreferredSize(new java.awt.Dimension(640, 640));
             window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
             window.add(display);
 
